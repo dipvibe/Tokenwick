@@ -62,7 +62,7 @@ jobs:
             build/Tokenwick.zip
             build/Tokenwick.dmg
 
-      - uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3.0.4
+      - uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         with:
           # The installer downloads the zip and its checksum from releases/latest.
           # The DMG is for downloading by hand.
